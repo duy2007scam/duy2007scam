@@ -11,7 +11,7 @@ from telegram.ext import Application, CommandHandler, CallbackQueryHandler, Mess
 
 TOKEN = os.getenv("BOT_TOKEN", "")
 ADMIN = int(os.getenv("ADMIN_ID", "0") or 0)
-SUPPORT = "https://t.me/mavcna88"
+SUPPORT = "https://t.me/SieuToc68Club"
 USER_FILE = "users.json"
 CODE_FILE = "codes.json"
 QR_FILE = "QR_VietQR.png"
