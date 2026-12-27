@@ -152,16 +152,16 @@ async def start(update, context):
         save(USER_FILE, users)
 
     confirmation = (
-        "✅ ĐÃ NHẬP THÀNH CÔNG CODE TÂN THỦ: TANTHU68CLUB\\n"
-        + ("🎁 Bạn được cộng: 50.000 VND\\n" if not already_claimed
-           else "ℹ️ Code tân thủ đã được nhận trước đó.\\n")
+        "✅ ĐÃ NHẬP THÀNH CÔNG CODE TÂN THỦ: TANTHU68CLUB\n"
+        + ("🎁 Bạn được cộng: 50.000 VND\n" if not already_claimed
+           else "ℹ️ Code tân thủ đã được nhận trước đó.\n")
     )
     await update.effective_message.reply_text(
-        "🎲 TÀI XỈU CHẴN LẺ\\n"
-        "Chào mừng bạn đến với tài xỉu 68CLUB!\\n"
+        "🎲 TÀI XỈU CHẴN LẺ\n"
+        "Chào mừng bạn đến với tài xỉu 68CLUB!\n"
         + confirmation
-        + " 💸 Rút tiền: nạp tối thiểu 20.000đ, cược tối thiểu 3 vòng.\\n"
-        + f"Chọn mục bên dưới 👇\\n💎 Số dư: {fmt(x['points'])} vnd",
+        + " 💸 Rút tiền: nạp tối thiểu 20.000đ, cược tối thiểu 3 vòng.\n"
+        + f"Chọn mục bên dưới 👇\n💎 Số dư: {fmt(x['points'])} vnd",
         reply_markup=menu(str(update.effective_user.id)),
     )
 
@@ -290,7 +290,7 @@ async def rut(update, context):
             "• Rút tối thiểu: 100.000đ\n"
             "• Cược tối thiểu: 3 vòng\n"
             "• Tổng cược hợp lệ tối thiểu: 150.000đ\n"
-            "Liên hệ: @mavcna88"
+            "Liên hệ: @SieuToc68Club"
         )
         return
     try:
@@ -749,8 +749,8 @@ async def callback(update, context):
         context.user_data["deposit_request_id"] = request_id
         caption = (
             "💎 THÔNG TIN NẠP TIỀN QR\n"
-            "🏦 Ngân hàng: TPBank\n"
-            "💳 Số tài khoản: 39790028888\n"
+            "🏦 Ngân hàng: Techcombank\n"
+            "💳 Số tài khoản: 1678558888\n"
             f"💵 Số tiền: {fmt(amount)}đ\n"
             f"📝 Nội dung chuyển khoản: {transfer_code}\n"
             "Nếu QR tự điền nội dung cũ, hãy sửa nội dung chuyển khoản thành mã NAP ở trên. "
@@ -872,7 +872,7 @@ async def callback(update, context):
             "• Rút tối thiểu: 100.000đ\n"
             "• Cược tối thiểu: 3 vòng\n"
             "• Tổng cược hợp lệ tối thiểu: 150.000đ\n"
-            "Liên hệ: @mavcna88",
+            "Liên hệ: @SieuToc68Club",
             reply_markup=InlineKeyboardMarkup([[InlineKeyboardButton("🏠 Menu", callback_data="home")]])
         )
 
